@@ -33,6 +33,10 @@ Everything in it is a fictional sample ("Sample Plumbing Co.", a `(555)` number,
 
 When you point your domain at the new host, change only the website records (the `www` CNAME and the plain-name A record). Leave your MX and TXT records alone, because those carry your email. Write them down before you start and check your email after.
 
+## Related
+
+Need the `LocalBusiness` JSON-LD for your own details? Use the companion generator and validator: <https://github.com/Kelvarion/localbusiness-jsonld-generator>.
+
 ## Notes
 
 - This is a starting point, not a guarantee of calls or search rankings.
