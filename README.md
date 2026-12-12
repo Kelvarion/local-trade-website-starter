@@ -44,9 +44,9 @@ Need the `LocalBusiness` JSON-LD for your own details? Use the companion generat
 
 ## Want it done for you?
 
-Rather have us customize, polish and launch a finished site for your business? See the live demos and the $0-upfront, $299 one-time offer at <https://kelvarionworks.com/studio/estimate/>. You approve the finished site before you pay, and there is a 30-day full refund. How the $299 site works, including who owns the domain: <https://kelvarionworks.com/studio/how-it-works/>.
+Rather have us customize, polish and launch a finished site for your business? See the live demos and the $0-upfront, $299 one-time offer at <https://kelvarionworks.com/studio/estimate/?utm_source=github>. You approve the finished site before you pay, and there is a 30-day full refund. How the $299 site works, including who owns the domain: <https://kelvarionworks.com/studio/how-it-works/?utm_source=github>.
 
-Using WordPress? The free Lite plugins are GPLv2 or later and are described at <https://kelvarionworks.com/plugins/>: [LocalPro Schema and Click-to-Call Bar](https://github.com/Kelvarion/kelvarion-localpro-schema-callbar-lite), [Contractor Quote Block](https://github.com/Kelvarion/kelvarion-contractor-quote-block-lite) and [Before/After Proof Block](https://github.com/Kelvarion/kelvarion-before-after-proof-block-lite).
+Using WordPress? The free Lite plugins are GPLv2 or later and are described at <https://kelvarionworks.com/plugins/?utm_source=github>: [LocalPro Schema and Click-to-Call Bar](https://github.com/Kelvarion/kelvarion-localpro-schema-callbar-lite), [Contractor Quote Block](https://github.com/Kelvarion/kelvarion-contractor-quote-block-lite) and [Before/After Proof Block](https://github.com/Kelvarion/kelvarion-before-after-proof-block-lite).
 
 ## License
 
