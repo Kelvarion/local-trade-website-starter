@@ -19,7 +19,7 @@ Everything in it is a fictional sample ("Sample Plumbing Co.", a `(555)` number,
 ## Customize it in about 5 minutes
 
 1. Open `index.html` in any text editor. Search for `Sample Plumbing Co.`, `555`, `example.com`, `Anytown`, `123 Example Street`, `ST`, `00000`, `Springfield Heights`, `Lakeview` and `North Ridge`, and replace each with your own details. Also search for `sample` (any capitals): the sample sentences in the intro, hours and FAQ and the "Fictional sample business" line in the footer must be rewritten or deleted. Comments that begin `REPLACE` mark the spots that matter most.
-2. Update the JSON-LD block in the `<head>` to match what the page says: name, phone, address, towns served, hours. Keep it identical to your Google Business Profile.
+2. Update the JSON-LD block in the `<head>` to match what the page says: name, phone, address, towns served, hours. Keep it identical to your Google Business Profile. Our free generator writes the block from a form: https://kelvarionworks.com/tools/local-business-json-ld-generator/?utm_source=github
 3. Edit the badges. Keep only the ones that are true for you, and put your real license number where it says `[your number]`. Do not add star ratings or review counts unless they are real and shown on the page.
 4. Change the colors at the top of `styles.css` (the `:root` block).
 5. Add your own photos if you like. Keep them small (under 200 KB each) and give each one `width`, `height` and `alt`.
@@ -37,7 +37,7 @@ When you point your domain at the new host, change only the website records (the
 ## Notes
 
 - This is a starting point, not a guarantee of calls or search rankings.
-- Written with AI assistance and then checked in a browser. Read it before you publish it, as you would any template.
+- Checked in a browser. Read it before you publish it, as you would any template.
 
 ## Want it done for you?
 
