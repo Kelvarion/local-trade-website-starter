@@ -18,12 +18,13 @@ Everything in it is a fictional sample ("Sample Plumbing Co.", a `(555)` number,
 
 ## Customize it in about 5 minutes
 
-1. Open `index.html` in any text editor. Search for `Sample Plumbing Co.`, `555`, `example.com`, `Anytown` and `123 Example Street`, and replace each with your own details. Comments that begin `REPLACE` mark the spots that matter most.
+1. Open `index.html` in any text editor. Search for `Sample Plumbing Co.`, `555`, `example.com`, `Anytown`, `123 Example Street`, `ST`, `00000`, `Springfield Heights`, `Lakeview` and `North Ridge`, and replace each with your own details. Also search for `sample` (any capitals): the sample sentences in the intro, hours and FAQ and the "Fictional sample business" line in the footer must be rewritten or deleted. Comments that begin `REPLACE` mark the spots that matter most.
 2. Update the JSON-LD block in the `<head>` to match what the page says: name, phone, address, towns served, hours. Keep it identical to your Google Business Profile.
 3. Edit the badges. Keep only the ones that are true for you, and put your real license number where it says `[your number]`. Do not add star ratings or review counts unless they are real and shown on the page.
 4. Change the colors at the top of `styles.css` (the `:root` block).
 5. Add your own photos if you like. Keep them small (under 200 KB each) and give each one `width`, `height` and `alt`.
 6. Open `index.html` on your phone, then tap every number and button.
+7. Last check: search the file again for `sample`, `00000`, `[your` and `555` (use your real number, not a `555` one). Nothing from the starter should be left. The `REPLACE` comments can stay or go.
 
 ## Free hosting
 
@@ -32,10 +33,6 @@ Everything in it is a fictional sample ("Sample Plumbing Co.", a `(555)` number,
 **GitHub Pages:** copy or fork this repo, then go to Settings, Pages, and publish from the `main` branch root.
 
 When you point your domain at the new host, change only the website records (the `www` CNAME and the plain-name A record). Leave your MX and TXT records alone, because those carry your email. Write them down before you start and check your email after.
-
-## Related
-
-Need the `LocalBusiness` JSON-LD for your own details? Use the companion generator and validator: <https://github.com/Kelvarion/localbusiness-jsonld-generator>.
 
 ## Notes
 
